@@ -1,0 +1,12 @@
+body {
+  background: #f0f4ff;
+}
+
+.card {
+  border-radius: 20px;
+}
+
+button {
+  font-size: 16px;
+  padding: 10px;
+}
